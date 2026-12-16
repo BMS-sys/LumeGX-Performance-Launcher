@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# User local config (contains local machine paths)
+config.json
+
+# Never commit third-party binaries, DLLs, caches, saves, or logs
+*.exe
+*.dll
+*.bin
+*.pdb
+*.log
+*.csv
+*.bak*
+bin/
+cache/
+data/
+logs/
+saves/
+downloads/
+qa-runs/
+.DS_Store
+Thumbs.db
